@@ -1,7 +1,7 @@
 # Basics
 To build a factory, assemble its components as shown below and left click the inventory block (barrel or chest) using a wooden hoe. If you are successful, you will receive a message confirming your factory's creation. Factories may share all components besides their inventory block.
 
-To view a factory's recipes, sneak and left click the inventory block.
+To view a factory's recipes, sneak and right click the inventory block.
 
 All factories use coal and/or charcoal for fuel. Both coal and charcoal are worth 8 fuel points each. All recipes take 10 seconds per fuel point used to complete.
 
